@@ -1,42 +1,62 @@
-👋 Hi, I’m @MarcusTr98  
-✨ I'm from Vietnam
-👀 I’m interested in programming, cycling, and fishing  
-🌱 I’m currently learning application development programming ( C, Java, SQL, HTML-CSS, Javascript...)  
-💞️ I'm looking to collaborate on:  
-*Projects with people who share my passion for coding, cycling, and fish  
-*Mobile app and web development projects  
-*Sharing knowledge and experience about cycling and fish  
-📫 How to reach me:  
-*Email: echtay1102@gmail.com  
-*Facebook: https://www.facebook.com/Mr.Bear2202/  
-*Github: https://github.com/MarcusTr98  
-*Thread: https://www.threads.net/@Marcus_tr22  
-*Instagram: https://www.instagram.com/Marcus_tr22  
-😄 Pronouns: He/him.  
-⚡ Fun fact: I can read Conan stories all day long without getting bored. :))))  
+# Hi, I'm Marcus Tran 👋
 
+**Java Backend Developer** · FPT Polytechnic Hải Phòng · GPA 3.9/4.0
 
+I started coding in late 2023 and have been building full-stack web applications ever since — with a focus on clean backend architecture, security, and real-world problem solving.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Mr.Bear2202) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/marcus_tr22) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@marcustran1998) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=flat&logo=.net&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat&logo=microsoft%20sql%20server&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=MarcusTr98&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=MarcusTr98&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MarcusTr98&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=MarcusTr98&theme=gruvbox&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 😂 Random Dev Meme
-<img src='https://randommeme-five.vercel.app/' style="height: 400px;"/>
+Before switching to software development, I spent 6+ years in production management and event operations, which shaped how I think about systems, processes, and working under pressure.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=MarcusTr98&icon=2&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Tech Stack
+
+**Backend**
+![Java](https://img.shields.io/badge/Java_21-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3.x-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security_6-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate_6-59666C?style=flat&logo=hibernate&logoColor=white)
+![Jakarta EE](https://img.shields.io/badge/Jakarta_EE_10-007396?style=flat&logo=jakarta&logoColor=white)
+
+**Database**
+![MySQL](https://img.shields.io/badge/MySQL-%2300000f.svg?style=flat&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+
+**Frontend**
+![Vue.js](https://img.shields.io/badge/Vue.js_3-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-323330?style=flat&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat&logo=bootstrap&logoColor=white)
+
+**Tooling & DevOps**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![JUnit5](https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [Marcus Electronics](https://github.com/MarcusTr98/marcus-electronics) | E-commerce platform with JWT auth, VNPAY payment, RBAC | Spring Boot 3 · Vue.js 3 · SQL Server |
+| [Marcus Videos](https://github.com/MarcusTr98/Marcus-video) | Online video platform with real-time chat & content management | Jakarta EE 10 · Hibernate · WebSocket |
+
+---
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=MarcusTr98&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=MarcusTr98&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=MarcusTr98&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+---
+
+## 📫 Contact
+
+[![Email](https://img.shields.io/badge/Email-marcus.tran2202%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:marcus.tran2202@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fmarcus--tran-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcus-tran-b45a76300/)
+[![Facebook](https://img.shields.io/badge/Facebook-Mr.Bear2202-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/Mr.Bear2202)
+
+⚡ *Fun fact: I can read Detective Conan all day without getting bored.*
