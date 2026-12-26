@@ -1,8 +1,6 @@
-# Hi, I'm Marcus Tran 👋
+[![Marcus Tran — Freelance Software and Web Developer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:155E75,100:0D9488&height=190&section=header&text=Marcus%20Tran&fontSize=52&fontColor=FFFFFF&fontAlignY=35&desc=Freelance%20Software%20and%20Web%20Developer&descAlignY=56&descSize=19&animation=fadeIn)](https://marcus-journey.vercel.app/)
 
-**Freelance Software & Web Developer** · Hải Phòng, Vietnam
-
-I build custom software and websites that help businesses digitize daily operations. I bring 6+ years of experience in production management and event operations.
+Based in **Hải Phòng, Vietnam**, I build custom software and websites that help businesses digitize daily operations. I bring 6+ years of experience in production management and event operations.
 
 **[Explore my 3D portfolio → Marcus Journey](https://marcus-journey.vercel.app/)** · [Discuss a project](mailto:marcus.tran2202@gmail.com)  
 11 stops from the factory floor to software development · 2016–2026 · EN / VI / 中文
@@ -26,6 +24,11 @@ I build custom software and websites that help businesses digitize daily operati
   <a href="https://github.com/MarcusTr98?tab=overview#contributions">
     <img src="https://streak-stats.demolab.com/?user=MarcusTr98&amp;theme=github-dark-blue&amp;hide_border=true" width="495" alt="Marcus Tran's total contributions, current streak and longest streak">
   </a>
+</p>
+
+<p align="center">
+  <img width="48%" alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MarcusTr98&amp;theme=github_dark">
+  <img width="48%" alt="Commits by hour in Vietnam (UTC+7)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MarcusTr98&amp;theme=github_dark&amp;utcOffset=7">
 </p>
 
 <details>
