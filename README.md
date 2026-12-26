@@ -22,7 +22,7 @@ Based in **Hải Phòng, Vietnam**, I build custom software and websites that he
 
 <p align="center">
   <a href="https://github.com/MarcusTr98?tab=overview#contributions">
-    <img src="https://streak-stats.demolab.com/?user=MarcusTr98&amp;theme=github-dark-blue&amp;hide_border=true" width="495" alt="Marcus Tran's total contributions, current streak and longest streak">
+    <img src="https://streak-stats.demolab.com/?user=MarcusTr98&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=FF8C32&amp;fire=FF8C32&amp;currStreakLabel=FF8C32&amp;currStreakNum=FF8C32" width="495" alt="Marcus Tran's total contributions, current streak and longest streak">
   </a>
 </p>
 
@@ -31,14 +31,16 @@ Based in **Hải Phòng, Vietnam**, I build custom software and websites that he
   <img width="48%" alt="Commits by hour in Vietnam (UTC+7)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MarcusTr98&amp;theme=github_dark&amp;utcOffset=7">
 </p>
 
-<details>
-<summary>View my contribution graph and profile summary</summary>
-
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarcusTr98&amp;theme=github_dark" width="700" alt="MarcusTr98's GitHub profile and contribution history">
 </p>
 
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarcusTr98/MarcusTr98/snake/snake-dark.svg">
+  <img width="100%" alt="Orange snake collecting my GitHub contributions" src="https://raw.githubusercontent.com/MarcusTr98/MarcusTr98/snake/snake.svg">
+</picture>
+
+[![GitHub Snake](https://github.com/MarcusTr98/MarcusTr98/actions/workflows/snake.yml/badge.svg)](https://github.com/MarcusTr98/MarcusTr98/actions/workflows/snake.yml)
 
 ## 🎓 Education & activities
 
