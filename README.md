@@ -20,6 +20,23 @@ I build custom software and websites that help businesses digitize daily operati
 | **Testing** | ![JUnit 5](https://img.shields.io/badge/JUnit_5-237449?style=flat&logo=junit5&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-226B50?style=flat) ![Postman](https://img.shields.io/badge/Postman-C34218?style=flat&logo=postman&logoColor=white) |
 | **Delivery** | ![Docker](https://img.shields.io/badge/Docker-1169C4?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-205FB8?style=flat&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-171717?style=flat&logo=vercel&logoColor=white) |
 
+## 📊 GitHub activity
+
+<p align="center">
+  <a href="https://github.com/MarcusTr98?tab=overview#contributions">
+    <img src="https://streak-stats.demolab.com/?user=MarcusTr98&amp;theme=github-dark-blue&amp;hide_border=true" width="495" alt="Marcus Tran's total contributions, current streak and longest streak">
+  </a>
+</p>
+
+<details>
+<summary>View my contribution graph and profile summary</summary>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarcusTr98&amp;theme=github_dark" width="700" alt="MarcusTr98's GitHub profile and contribution history">
+</p>
+
+</details>
+
 ## 🎓 Education & activities
 
 FPT Polytechnic Hải Phòng · Software Development · GPA **3.9/4.0**
