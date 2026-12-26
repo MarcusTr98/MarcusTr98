@@ -2,34 +2,23 @@
 
 **Freelance Software & Web Developer** · Hải Phòng, Vietnam
 
-I build custom software, websites, and digital transformation tools that help businesses move from paper forms and spreadsheets to applications tailored to their workflows.
+I build custom software and websites that help businesses digitize daily operations. I bring 6+ years of experience in production management and event operations.
 
 **[Explore my 3D portfolio → Marcus Journey](https://marcus-journey.vercel.app/)** · [Discuss a project](mailto:marcus.tran2202@gmail.com)  
 11 stops from the factory floor to software development · 2016–2026 · EN / VI / 中文
 
-## From the factory floor to code
-
-Before I wrote my first line of code in 2023, I spent over six years in production management and event operations. On the factory floor, I worked on questions like *why does this step keep slowing everyone down?* I still ask that when I build software.
-
-Java and Spring Boot are my go-to tools for backend work. Lately, I’ve also been building desktop apps with Go, working on real-time features with Socket.IO, and using Three.js to tell my story in 3D.
-
 ## 🛠️ Tech stack
-
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-39772B?logo=springboot&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-007D9C?logo=go&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?logo=vuedotjs&logoColor=4FC08D)
-![Next.js](https://img.shields.io/badge/Next.js-171717?logo=nextdotjs&logoColor=white)
 
 | Area | Tools I use |
 | :--- | :--- |
-| Backend | Spring Boot · Spring Security · JPA / Hibernate · Node.js · NestJS · Fastify |
-| Authentication & real-time | OAuth 2.0 · JWT · WebSocket · Socket.IO |
-| Web | Vue 3 · Pinia · React · Next.js · Tailwind CSS · Bootstrap |
-| 3D & desktop | Three.js · React Three Fiber · Go · Wails |
-| Databases | PostgreSQL · SQL Server · MySQL · SQLite |
-| Testing & delivery | JUnit 5 · Playwright · Postman · Docker · GitHub Actions · Vercel |
+| **Languages** | ![Java](https://img.shields.io/badge/Java-B45309?style=flat&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Go](https://img.shields.io/badge/Go-007D9C?style=flat&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E) |
+| **Backend** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-39772B?style=flat&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-39772B?style=flat&logo=springsecurity&logoColor=white) ![JPA / Hibernate](https://img.shields.io/badge/JPA_%2F_Hibernate-59666C?style=flat&logo=hibernate&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-337A39?style=flat&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-C51A46?style=flat&logo=nestjs&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-202733?style=flat&logo=fastify&logoColor=white) |
+| **Auth & real-time** | ![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-475569?style=flat) ![JWT](https://img.shields.io/badge/JWT-4338CA?style=flat&logo=jsonwebtokens&logoColor=white) ![WebSocket](https://img.shields.io/badge/WebSocket-036A81?style=flat) ![Socket.IO](https://img.shields.io/badge/Socket.IO-24292F?style=flat&logo=socketdotio&logoColor=white) |
+| **Frontend** | ![Vue 3](https://img.shields.io/badge/Vue_3-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D) ![Pinia](https://img.shields.io/badge/Pinia-946000?style=flat) ![React](https://img.shields.io/badge/React-202732?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-171717?style=flat&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0E7490?style=flat&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7234C9?style=flat&logo=bootstrap&logoColor=white) |
+| **3D & desktop** | ![Three.js](https://img.shields.io/badge/Three.js-222831?style=flat&logo=threedotjs&logoColor=white) ![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-344269?style=flat&logo=react&logoColor=61DAFB) ![Wails](https://img.shields.io/badge/Wails-AA3036?style=flat) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-005E86?style=flat&logo=mysql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-A4262C?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-064D79?style=flat&logo=sqlite&logoColor=white) |
+| **Testing** | ![JUnit 5](https://img.shields.io/badge/JUnit_5-237449?style=flat&logo=junit5&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-226B50?style=flat) ![Postman](https://img.shields.io/badge/Postman-C34218?style=flat&logo=postman&logoColor=white) |
+| **Delivery** | ![Docker](https://img.shields.io/badge/Docker-1169C4?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-205FB8?style=flat&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-171717?style=flat&logo=vercel&logoColor=white) |
 
 ## 🎓 Education & activities
 
